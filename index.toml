@@ -1,0 +1,66 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "cad42f4771f458fddf1bec420e465d01ab51dde046a6fcc88d4f747aaa8d83ef"
+metafile = true
+
+[[files]]
+file = "mods/morechathistory.pw.toml"
+hash = "7d90a16c5108305085d800f983142723455a37cab8a47ba44f5b01ea23683e90"
+metafile = true
+
+[[files]]
+file = "mods/fast-ip-ping.pw.toml"
+hash = "ba98b72f1449366f8abdf1139edd8ae3e7f8764551ba87d48c7106dc34e4b959"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "c7dea4f3952f8fa726e442c926d915ccb32d60ad60481d479b6cbe6560b741f3"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "cec399ca70542fbaa116c8e10c4a7ab72c8fdfc7a76d206201106865ad9ba0b9"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "0049df2cda58d31fb374c7d9bb4800a0cf025a0f14e97f048fd5bad6c5984660"
+metafile = true
+
+[[files]]
+file = "mods/indium.pw.toml"
+hash = "499c160834cb86b09e09f7e78142640aadb79df9cd59f6dcb73179c2b87c45d4"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "0794314cf02436f9b925476d533126afe4d9ed2f314df3420e2eb61b866c9faf"
+metafile = true
+
+[[files]]
+file = "mods/iris.pw.toml"
+hash = "49657ab14b96248c01c8f7493ff6a36f1ec7332572e73e1df333adeecb719aff"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "fc655d3d09dea36fbf2d30694eaf1d5b945386f08a902b2f92618916051d18f6"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "7543635d3b4ea976c84543111f3a00b7589e515bc448fd4894acc6dc4f303294"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "65b680bd65dea7d2a8faee4a994049745e5afd21057094a49405e6c0399e020c"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "f9a9c8ed2796754740c54834412c692ad6c2ab0e46af368b31d57c9a37735fb7"
+metafile = true

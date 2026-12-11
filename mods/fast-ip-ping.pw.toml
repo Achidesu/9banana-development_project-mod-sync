@@ -1,0 +1,12 @@
+name = "Fast IP Ping"
+filename = "fast-ip-ping-v1.0.8-mc1.20.4-fabric.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/9mtu0sUO/versions/orESoHrJ/fast-ip-ping-v1.0.8-mc1.20.4-fabric.jar"
+hash-format = "sha1"
+hash = "847a3adacb1d69703098ca4f35c9bd67c096a2fa"
+
+[update.modrinth]
+mod-id = "9mtu0sUO"
+version = "orESoHrJ"

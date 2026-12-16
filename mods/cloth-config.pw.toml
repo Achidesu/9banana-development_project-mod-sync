@@ -1,0 +1,12 @@
+name = "Cloth Config API"
+filename = "cloth-config-11.1.165-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9s6osm5g/versions/skiAGc3N/cloth-config-11.1.165-fabric.jar"
+hash-format = "sha1"
+hash = "3ec7e3df1e2c60891b9a247f673c5e0ba772af9e"
+
+[update.modrinth]
+mod-id = "9s6osm5g"
+version = "skiAGc3N"

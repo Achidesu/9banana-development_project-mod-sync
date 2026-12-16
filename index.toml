@@ -16,8 +16,18 @@ hash = "ba98b72f1449366f8abdf1139edd8ae3e7f8764551ba87d48c7106dc34e4b959"
 metafile = true
 
 [[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "837f891bab2d852fa1118180a9c00ca39a0fd38eab304ee8538172b3434782b4"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "c7dea4f3952f8fa726e442c926d915ccb32d60ad60481d479b6cbe6560b741f3"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "c23ef22a4d59b68f2de3162cfbdbbf4efd57fd81e11b46c45d7db1edf83d2a58"
 metafile = true
 
 [[files]]
@@ -27,7 +37,7 @@ metafile = true
 
 [[files]]
 file = "mods/entityculling.pw.toml"
-hash = "0049df2cda58d31fb374c7d9bb4800a0cf025a0f14e97f048fd5bad6c5984660"
+hash = "7d7180743a919a5456aa1770f9b5d82ebebc4534df8033a4f9b598eec901580b"
 metafile = true
 
 [[files]]

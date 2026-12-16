@@ -1,0 +1,8 @@
+name = "Character Profile"
+filename = "charprofile-1.0.0.jar"
+side = "both"
+
+[download]
+url = "https://raw.githubusercontent.com/Achidesu/9banana-development_project-mod-sync/main/jars/charprofile-1.0.0.jar"
+hash-format = "sha1"
+hash = "b10aa798134e7b5a429fabf72ad9bd990c339631"

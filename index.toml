@@ -1,6 +1,11 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/character-profile.pw.toml"
+hash = "314a31a63a7563bac9a67bedb027e131288d0e5bb46fdaa2a7a460633533bff6"
+metafile = true
+
+[[files]]
 file = "mods/xaeros-minimap.pw.toml"
 hash = "cad42f4771f458fddf1bec420e465d01ab51dde046a6fcc88d4f747aaa8d83ef"
 metafile = true
